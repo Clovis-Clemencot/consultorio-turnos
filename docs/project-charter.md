@@ -1,7 +1,7 @@
 # Project Charter (borrador)
 
 **Proyecto:** Consultorio Turnos
-**Responsable:** Clovis Claudio Clemencot
+**Responsable:** Clovis Clemencot
 **Objetivo:** ordenar los turnos y la caja de un consultorio en una app de escritorio.
 
 ## Alcance del MVP
